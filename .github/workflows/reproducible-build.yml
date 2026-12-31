@@ -2,8 +2,6 @@ name: Reproducible Build
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17 5 * * 3'
 
 permissions:
   contents: read
